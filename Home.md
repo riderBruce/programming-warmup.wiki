@@ -1,1 +1,3 @@
-Welcome to the programming-warmup wiki!
+# 📘 Redirecting...
+
+Please visit 👉 [Learning Plan](Learning-Plan)
