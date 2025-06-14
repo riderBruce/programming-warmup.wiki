@@ -6,7 +6,7 @@
 - [x] Day 1–3: Lists, Functions, Conditions
 - [x] Day 4–6: File I/O and String Search
 - [x] Day 7–9: JSON and Quiz Games
-- [x] Day 10: CSV practice
+- [ ] Day 10: CSV practice
 - [ ] Day 11–15: Mini tools (converter, timer, logger)
 
 ### July
@@ -25,7 +25,7 @@
 ## 🎥 CrashCourse Computer Science
 
 - [x] Ep.1 – What is a Computer?
-- [ ] Ep.2 – Electronic Logic Gates
+- [x] Ep.2 – Electronic Computing – [📄 Summary](../wiki/Week_2_Tech_Video.md)
 - [ ] Ep.3 – CPU, ALU, Memory
 - [ ] Ep.4 – Programming Languages
 - [ ] Ep.5 – Operating Systems
