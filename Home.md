@@ -1,3 +1,3 @@
 # 📘 Redirecting...
 
-Please visit 👉 [📅 Learning Plan](Learning-Plan)
+Please visit 👉 [📅 Learning Plan](📅 Learning Plan)
