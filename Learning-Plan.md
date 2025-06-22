@@ -7,8 +7,9 @@
 - [x] Day 4–6: File I/O and String Search
 - [x] Day 7–9: JSON and Quiz Games
 - [x] Day 10: CSV practice
-- [x] Day 11: CSV Budget Tracker - [detail](..wiki/Day_11_CSV_Budget_Tracker.md)
-- [ ] Day 12–15: Mini tools (converter, timer, logger)
+- [x] Day 11: CSV Budget Tracker – [📄 Detail](Day_11_CSV_Budget_Tracker.md)
+- [x] Day 12: Unit Converter
+- [x] Day 11–15: Mini tools (converter, timer, logger, journal)
 
 ### July
 - [ ] CLI App with menu (contact manager v2)
@@ -27,6 +28,7 @@
 
 - [x] Ep.1 – What is a Computer?
 - [x] Ep.2 – Electronic Computing – [📄 Summary](../wiki/Week_2_Tech_Video.md)
-- [ ] Ep.3 – CPU, ALU, Memory
-- [ ] Ep.4 – Programming Languages
-- [ ] Ep.5 – Operating Systems
+- [x] Ep.3 – Boolean Algebra and Logic Gate - [🧾 Summary](../wiki/Week_3_Tech_video.md)
+- [ ] Ep.4 – CPU, ALU, Memory
+- [ ] Ep.5 – Programming Languages
+- [ ] Ep.6 – Operating Systems
