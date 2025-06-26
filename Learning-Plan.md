@@ -7,7 +7,7 @@
 - [x] Day 4–6: File I/O and String Search
 - [x] Day 7–9: JSON and Quiz Games
 - [x] Day 10: CSV practice
-- [x] Day 11: CSV Budget Tracker – [📄 Detail](Day_11_CSV_Budget_Tracker.md)
+- [x] Day 11: CSV Budget Tracker – [📄 Detail](https://github.com/riderBruce/programming-warmup/blob/nodetest_1/wiki/Day_11_CSV_Budget_Tracker.md)
 - [x] Day 12: Unit Converter
 - [x] Day 11–15: Mini tools (converter, timer, logger, journal)
 - [x] **Day 16+:** Refactoring, Cleanup, Packaging
